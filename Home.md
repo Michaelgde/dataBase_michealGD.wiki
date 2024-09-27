@@ -19,13 +19,9 @@ download now ==> coming soon....
 
 play on browser ==> coming soon....
 
-**MODS**
 
-DOCUMENTATION
 
-get the player => runtimeScene.getObjects("player")[0]
 
-do console.log(runtimeScene.getObjects("player")[0]) to see players properties
 
 
 
